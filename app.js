@@ -1,4 +1,4 @@
-const API_KEY = 'YOUR_API_KEY_HERE'; // You'll need to get this from openweathermap.org
+const API_KEY = '49ab5862cc080500478bbe29a79cd812'; // You'll need to get this from openweathermap.org
 const API_URL = 'https://api.openweathermap.org/data/2.5/weather';
 
 const DEMO_DATA = {
